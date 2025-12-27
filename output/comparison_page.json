@@ -1,0 +1,27 @@
+{
+    "productA": {
+        "name": "GlowBoost Vitamin C Serum",
+        "ingredients": [
+            "Vitamin C",
+            "Hyaluronic Acid"
+        ],
+        "benefits": [
+            "Brightening",
+            "Fades dark spots"
+        ],
+        "price": "\u00e2\u201a\u00b9699"
+    },
+    "productB": {
+        "name": "RadiantSkin Serum",
+        "ingredients": [
+            "Vitamin C",
+            "Aloe Extract"
+        ],
+        "benefits": [
+            "Brightening",
+            "Hydration"
+        ],
+        "price": "\u20b9599"
+    },
+    "comparison_notes": "Comparison based only on listed ingredients and price."
+}

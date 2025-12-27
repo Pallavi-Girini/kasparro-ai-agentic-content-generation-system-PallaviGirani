@@ -1,0 +1,25 @@
+{
+    "title": "FAQ",
+    "items": [
+        {
+            "question": "What is this product used for?",
+            "answer": "Answer is generated using available product information only."
+        },
+        {
+            "question": "What are the key ingredients in GlowBoost Vitamin C Serum?",
+            "answer": "Answer is generated using available product information only."
+        },
+        {
+            "question": "What is the concentration of Vitamin C in this serum?",
+            "answer": "Answer is generated using available product information only."
+        },
+        {
+            "question": "How should I apply this serum?",
+            "answer": "Answer is generated using available product information only."
+        },
+        {
+            "question": "Can I use it daily?",
+            "answer": "Answer is generated using available product information only."
+        }
+    ]
+}
